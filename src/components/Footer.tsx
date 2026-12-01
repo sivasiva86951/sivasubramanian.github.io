@@ -12,7 +12,7 @@ export function Footer() {
         <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4">
           <BrandLogo showText={false} />
           <p className="text-slate-500 dark:text-slate-400 text-xs sm:text-sm text-center sm:text-left">
-            &copy; {currentYear} {personalInfo.name} Â· {personalInfo.title}
+            &copy; {currentYear} {personalInfo.name} &middot; {personalInfo.title}
           </p>
         </div>
 

@@ -318,7 +318,7 @@ export const whyWorkWithMe: WhyWorkItem[] = [
   {
     id: 'direct-comm',
     title: 'Direct Communication',
-    description: 'Work directly with the developer building your productâ€”no middlemen or handoff delays.',
+    description: 'Work directly with the developer building your product,no middlemen or handoff delays.',
   },
   {
     id: 'practical',

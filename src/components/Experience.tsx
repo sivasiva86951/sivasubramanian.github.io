@@ -16,7 +16,7 @@ export function Experience() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-4 sm:mb-5">
           <div>
             <span className="inline-block px-3 py-1 rounded-full bg-violet-500/10 border border-violet-500/25 text-violet-600 dark:text-violet-400 text-[11px] font-semibold uppercase tracking-widest mb-2">
-              Career Â· 3+ Years
+              Career &middot; 3+ Years
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
               Professional Experience

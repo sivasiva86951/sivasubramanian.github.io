@@ -64,7 +64,7 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
             </h2>
             <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-700 text-[11px] font-semibold">
               <CheckCircle2 className="w-3 h-3" />
-              Single-Column Â· Standard ATS Format
+              Single-Column &middot; Standard ATS Format
             </span>
           </div>
 

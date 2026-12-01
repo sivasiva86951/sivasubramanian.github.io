@@ -42,7 +42,7 @@ export function Projects() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-3 mb-4 sm:mb-5">
           <div>
             <span className="inline-block px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/25 text-indigo-600 dark:text-indigo-400 text-[11px] font-semibold uppercase tracking-widest mb-2">
-              Portfolio Â· Demo &amp; Personal Work
+              Portfolio &middot; Demo &amp; Personal Work
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
               Featured Projects
