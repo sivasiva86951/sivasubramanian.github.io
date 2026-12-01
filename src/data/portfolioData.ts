@@ -103,14 +103,14 @@ export const skillCategories: SkillCategory[] = [
     id: 'frontend',
     title: 'Frontend',
     icon: 'layout',
-    accent: 'from-sky-500 to-cyan-400',
+    accent: 'from-indigo-500 to-blue-500',
     skills: ['React', 'Angular', 'JavaScript', 'TypeScript', 'HTML5', 'CSS3', 'Bootstrap'],
   },
   {
     id: 'backend',
     title: 'Backend',
     icon: 'server',
-    accent: 'from-teal-500 to-emerald-400',
+    accent: 'from-violet-500 to-purple-500',
     skills: [
       'C#',
       '.NET 8',
@@ -124,7 +124,7 @@ export const skillCategories: SkillCategory[] = [
     id: 'database',
     title: 'Database',
     icon: 'database',
-    accent: 'from-indigo-500 to-sky-400',
+    accent: 'from-blue-600 to-indigo-500',
     skills: [
       'MySQL',
       'Microsoft SQL Server',
@@ -318,7 +318,7 @@ export const whyWorkWithMe: WhyWorkItem[] = [
   {
     id: 'direct-comm',
     title: 'Direct Communication',
-    description: 'Work directly with the developer building your product—no middlemen or handoff delays.',
+    description: 'Work directly with the developer building your productâ€”no middlemen or handoff delays.',
   },
   {
     id: 'practical',

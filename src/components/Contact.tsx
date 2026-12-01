@@ -122,7 +122,7 @@ export function Contact({ prefilledSubject = '' }: ContactProps) {
       >
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-4 sm:mb-5">
           <div>
-            <span className="inline-block px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/25 text-sky-600 dark:text-sky-400 text-[11px] font-semibold uppercase tracking-widest mb-2">
+            <span className="inline-block px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/25 text-indigo-600 dark:text-indigo-400 text-[11px] font-semibold uppercase tracking-widest mb-2">
               Connect
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
@@ -148,7 +148,7 @@ export function Contact({ prefilledSubject = '' }: ContactProps) {
                   href={`mailto:${personalInfo.email}`}
                   className="flex items-center gap-3 min-w-0"
                 >
-                  <div className="w-9 h-9 rounded-lg bg-sky-500/15 text-sky-600 dark:text-sky-400 flex items-center justify-center shrink-0">
+                  <div className="w-9 h-9 rounded-lg bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0">
                     <Mail className="w-4 h-4" />
                   </div>
                   <div className="min-w-0">
@@ -164,10 +164,10 @@ export function Contact({ prefilledSubject = '' }: ContactProps) {
                   type="button"
                   onClick={handleCopyEmail}
                   aria-label="Copy email address"
-                  className="p-2 rounded-lg text-slate-500 hover:text-sky-600 dark:hover:text-sky-300 hover:bg-slate-200/60 dark:hover:bg-slate-800 transition-colors cursor-pointer shrink-0"
+                  className="p-2 rounded-lg text-slate-500 hover:text-indigo-600 dark:hover:text-indigo-300 hover:bg-slate-200/60 dark:hover:bg-slate-800 transition-colors cursor-pointer shrink-0"
                 >
                   {copiedField === 'email' ? (
-                    <Check className="w-4 h-4 text-teal-500" />
+                    <Check className="w-4 h-4 text-violet-500" />
                   ) : (
                     <Copy className="w-4 h-4" />
                   )}
@@ -205,9 +205,9 @@ export function Contact({ prefilledSubject = '' }: ContactProps) {
                   href={personalInfo.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 hover:border-sky-500/40 transition-colors"
+                  className="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 hover:border-indigo-500/40 transition-colors"
                 >
-                  <LinkedinIcon className="w-4 h-4 text-sky-600 dark:text-sky-400 shrink-0" />
+                  <LinkedinIcon className="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0" />
                   <span className="text-xs font-semibold text-slate-800 dark:text-slate-200">
                     LinkedIn
                   </span>
@@ -216,7 +216,7 @@ export function Contact({ prefilledSubject = '' }: ContactProps) {
                   href={personalInfo.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 hover:border-sky-500/40 transition-colors"
+                  className="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 hover:border-indigo-500/40 transition-colors"
                 >
                   <GithubIcon className="w-4 h-4 text-slate-700 dark:text-slate-300 shrink-0" />
                   <span className="text-xs font-semibold text-slate-800 dark:text-slate-200">
@@ -226,7 +226,7 @@ export function Contact({ prefilledSubject = '' }: ContactProps) {
               </div>
 
               <div className="flex items-center gap-2 pt-1 text-xs text-slate-500 dark:text-slate-400">
-                <MapPin className="w-3.5 h-3.5 text-sky-500 shrink-0" />
+                <MapPin className="w-3.5 h-3.5 text-indigo-500 shrink-0" />
                 <span>{personalInfo.location}</span>
               </div>
             </div>
@@ -253,7 +253,7 @@ export function Contact({ prefilledSubject = '' }: ContactProps) {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Your name"
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-500/40 focus:border-sky-500"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 focus:border-indigo-500"
                   />
                   {errors.name && (
                     <p className="mt-1 text-xs text-rose-500">{errors.name}</p>
@@ -273,7 +273,7 @@ export function Contact({ prefilledSubject = '' }: ContactProps) {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="you@example.com"
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-500/40 focus:border-sky-500"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 focus:border-indigo-500"
                   />
                   {errors.email && (
                     <p className="mt-1 text-xs text-rose-500">{errors.email}</p>
@@ -294,7 +294,7 @@ export function Contact({ prefilledSubject = '' }: ContactProps) {
                   value={subject}
                   onChange={(e) => setSubject(e.target.value)}
                   placeholder="Project enquiry, website redesign, API work..."
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-500/40 focus:border-sky-500"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 focus:border-indigo-500"
                 />
                 {errors.subject && (
                   <p className="mt-1 text-xs text-rose-500">{errors.subject}</p>
@@ -314,7 +314,7 @@ export function Contact({ prefilledSubject = '' }: ContactProps) {
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder="Tell me briefly about your project, timeline, or requirements..."
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-500/40 focus:border-sky-500 resize-y"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 focus:border-indigo-500 resize-y"
                 />
                 {errors.message && (
                   <p className="mt-1 text-xs text-rose-500">{errors.message}</p>
@@ -329,7 +329,7 @@ export function Contact({ prefilledSubject = '' }: ContactProps) {
                       ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-700 dark:text-emerald-300'
                       : submitStatus.type === 'error'
                         ? 'bg-rose-500/10 border-rose-500/30 text-rose-700 dark:text-rose-300'
-                        : 'bg-sky-500/10 border-sky-500/30 text-sky-700 dark:text-sky-300'
+                        : 'bg-indigo-500/10 border-indigo-500/30 text-indigo-700 dark:text-indigo-300'
                   }`}
                 >
                   {submitStatus.text}
@@ -340,7 +340,7 @@ export function Contact({ prefilledSubject = '' }: ContactProps) {
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-sm font-semibold bg-gradient-to-r from-sky-500 to-teal-400 text-slate-950 hover:brightness-110 disabled:opacity-60 transition-all cursor-pointer shadow-sm shadow-sky-500/20"
+                  className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-sm font-semibold bg-gradient-to-r from-indigo-600 to-violet-600 text-white hover:brightness-110 disabled:opacity-60 transition-all cursor-pointer shadow-sm shadow-indigo-500/20"
                 >
                   <Send className="w-4 h-4" />
                   {submitting ? 'Sending...' : 'Send Message'}

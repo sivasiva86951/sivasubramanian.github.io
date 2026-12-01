@@ -15,7 +15,7 @@ export function About() {
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           <div className="lg:col-span-6 space-y-3">
-            <span className="inline-block px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/25 text-sky-600 dark:text-sky-400 text-[11px] font-semibold uppercase tracking-widest">
+            <span className="inline-block px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/25 text-indigo-600 dark:text-indigo-400 text-[11px] font-semibold uppercase tracking-widest">
               About Me
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
@@ -33,10 +33,10 @@ export function About() {
             {aboutHighlights.map((item) => (
               <div
                 key={item.title}
-                className="rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200/90 dark:border-slate-800 p-4 hover:border-sky-500/40 transition-colors"
+                className="rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200/90 dark:border-slate-800 p-4 hover:border-indigo-500/40 transition-colors"
               >
                 <div className="flex items-start gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-teal-500 dark:text-teal-400 shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-4 h-4 text-violet-500 dark:text-violet-400 shrink-0 mt-0.5" />
                   <div>
                     <h3 className="text-sm font-bold text-slate-900 dark:text-white mb-1">
                       {item.title}

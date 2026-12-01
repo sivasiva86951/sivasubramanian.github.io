@@ -41,8 +41,8 @@ export function Projects() {
       >
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-3 mb-4 sm:mb-5">
           <div>
-            <span className="inline-block px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/25 text-sky-600 dark:text-sky-400 text-[11px] font-semibold uppercase tracking-widest mb-2">
-              Portfolio · Demo &amp; Personal Work
+            <span className="inline-block px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/25 text-indigo-600 dark:text-indigo-400 text-[11px] font-semibold uppercase tracking-widest mb-2">
+              Portfolio Â· Demo &amp; Personal Work
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
               Featured Projects
@@ -58,7 +58,7 @@ export function Projects() {
                 onClick={() => setSelectedTech(tag)}
                 className={`px-3.5 py-1.5 rounded-full text-xs font-medium transition-all cursor-pointer ${
                   selectedTech === tag
-                    ? 'bg-gradient-to-r from-sky-500 to-teal-400 text-slate-950 font-semibold shadow-sm shadow-sky-500/20'
+                    ? 'bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-semibold shadow-sm shadow-indigo-500/20'
                     : 'bg-white dark:bg-slate-900/70 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-800 hover:text-slate-900 dark:hover:text-white'
                 }`}
               >
@@ -76,7 +76,7 @@ export function Projects() {
             <button
               type="button"
               onClick={() => setSelectedTech('All')}
-              className="mt-3 text-xs font-semibold text-sky-600 dark:text-sky-400 hover:underline cursor-pointer"
+              className="mt-3 text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline cursor-pointer"
             >
               Reset filter
             </button>
@@ -88,13 +88,13 @@ export function Projects() {
               return (
                 <article
                   key={project.id}
-                  className="group relative flex flex-col justify-between rounded-2xl bg-white dark:bg-slate-900/65 border border-slate-200 dark:border-slate-800/90 p-5 sm:p-6 hover:border-sky-500/40 transition-all duration-300 shadow-xs overflow-hidden"
+                  className="group relative flex flex-col justify-between rounded-2xl bg-white dark:bg-slate-900/65 border border-slate-200 dark:border-slate-800/90 p-5 sm:p-6 hover:border-indigo-500/40 transition-all duration-300 shadow-xs overflow-hidden"
                 >
                   <div>
                     {/* Mini UI Mockup Header */}
                     <div className="rounded-xl bg-slate-100/90 dark:bg-slate-950/80 border border-slate-200/80 dark:border-slate-800/80 p-3.5 mb-4 flex items-center justify-between gap-3">
                       <div className="flex items-center gap-3">
-                        <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-500/20 to-teal-500/20 border border-sky-500/25 flex items-center justify-center text-sky-600 dark:text-sky-400 shrink-0">
+                        <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500/20 to-violet-500/20 border border-indigo-500/25 flex items-center justify-center text-indigo-600 dark:text-indigo-400 shrink-0">
                           <Icon className="w-5 h-5" />
                         </div>
                         <div>
@@ -102,11 +102,11 @@ export function Projects() {
                             <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-md bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/20">
                               {project.badge}
                             </span>
-                            <span className="text-[11px] font-medium text-teal-600 dark:text-teal-400">
+                            <span className="text-[11px] font-medium text-violet-600 dark:text-violet-400">
                               {project.category}
                             </span>
                           </div>
-                          <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-0.5 group-hover:text-sky-600 dark:group-hover:text-sky-300 transition-colors">
+                          <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-0.5 group-hover:text-indigo-600 dark:group-hover:text-indigo-300 transition-colors">
                             {project.title}
                           </h3>
                         </div>
@@ -115,7 +115,7 @@ export function Projects() {
                       <div className="hidden sm:flex items-center gap-1" aria-hidden="true">
                         <span className="w-2 h-2 rounded-full bg-slate-300 dark:bg-slate-700" />
                         <span className="w-2 h-2 rounded-full bg-slate-300 dark:bg-slate-700" />
-                        <span className="w-2 h-2 rounded-full bg-sky-400" />
+                        <span className="w-2 h-2 rounded-full bg-indigo-400" />
                       </div>
                     </div>
 
@@ -124,9 +124,9 @@ export function Projects() {
                     </p>
 
                     {/* My Contribution */}
-                    <div className="rounded-xl bg-sky-500/5 dark:bg-sky-500/10 border border-sky-500/15 px-3.5 py-2.5 mb-4">
+                    <div className="rounded-xl bg-indigo-500/5 dark:bg-indigo-500/10 border border-indigo-500/15 px-3.5 py-2.5 mb-4">
                       <p className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
-                        <span className="font-semibold text-sky-700 dark:text-sky-300">
+                        <span className="font-semibold text-indigo-700 dark:text-indigo-300">
                           My Contribution:{' '}
                         </span>
                         {project.contribution}
@@ -139,7 +139,7 @@ export function Projects() {
                           key={feature}
                           className="flex items-start gap-2 text-slate-600 dark:text-slate-300 text-xs"
                         >
-                          <CheckCircle2 className="w-3.5 h-3.5 text-teal-500 dark:text-teal-400 shrink-0 mt-0.5" />
+                          <CheckCircle2 className="w-3.5 h-3.5 text-violet-500 dark:text-violet-400 shrink-0 mt-0.5" />
                           <span>{feature}</span>
                         </li>
                       ))}
@@ -151,7 +151,7 @@ export function Projects() {
                       {project.tech.map((t) => (
                         <span
                           key={t}
-                          className="px-2 py-0.5 rounded-md bg-sky-500/10 border border-sky-500/20 text-sky-700 dark:text-sky-300 text-[11px] font-mono"
+                          className="px-2 py-0.5 rounded-md bg-indigo-500/10 border border-indigo-500/20 text-indigo-700 dark:text-indigo-300 text-[11px] font-mono"
                         >
                           {t}
                         </span>
@@ -164,7 +164,7 @@ export function Projects() {
                           href={project.githubUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1 text-xs font-medium text-slate-600 dark:text-slate-300 hover:text-sky-600 dark:hover:text-sky-400"
+                          className="inline-flex items-center gap-1 text-xs font-medium text-slate-600 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400"
                         >
                           <GithubIcon className="w-3.5 h-3.5" />
                           Code
@@ -175,7 +175,7 @@ export function Projects() {
                           href={project.liveUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1 text-xs font-medium text-sky-600 dark:text-sky-400 hover:underline"
+                          className="inline-flex items-center gap-1 text-xs font-medium text-indigo-600 dark:text-indigo-400 hover:underline"
                         >
                           <ExternalLink className="w-3.5 h-3.5" />
                           Live Demo

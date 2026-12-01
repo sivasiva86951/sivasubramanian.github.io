@@ -15,8 +15,8 @@ export function Experience() {
       >
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-4 sm:mb-5">
           <div>
-            <span className="inline-block px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/25 text-teal-600 dark:text-teal-400 text-[11px] font-semibold uppercase tracking-widest mb-2">
-              Career · 3+ Years
+            <span className="inline-block px-3 py-1 rounded-full bg-violet-500/10 border border-violet-500/25 text-violet-600 dark:text-violet-400 text-[11px] font-semibold uppercase tracking-widest mb-2">
+              Career Â· 3+ Years
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
               Professional Experience
@@ -27,24 +27,24 @@ export function Experience() {
           </p>
         </div>
 
-        <div className="relative pl-5 sm:pl-8 space-y-4 before:content-[''] before:absolute before:left-2 sm:before:left-3 before:top-2 before:bottom-2 before:w-px before:bg-gradient-to-b before:from-sky-500 before:via-teal-400 before:to-slate-300 dark:before:to-slate-800">
+        <div className="relative pl-5 sm:pl-8 space-y-4 before:content-[''] before:absolute before:left-2 sm:before:left-3 before:top-2 before:bottom-2 before:w-px before:bg-gradient-to-b before:from-indigo-500 before:via-violet-400 before:to-slate-300 dark:before:to-slate-800">
           {experiences.map((exp) => (
             <div key={exp.id} className="relative group">
               <div
                 className={`absolute -left-[18px] sm:-left-[26px] top-5 w-3.5 h-3.5 rounded-full border-2 border-slate-50 dark:border-slate-950 ${
                   exp.current
-                    ? 'bg-teal-500 shadow-[0_0_12px_rgba(20,184,166,0.6)]'
-                    : 'bg-sky-500'
+                    ? 'bg-violet-500 shadow-[0_0_12px_rgba(20,184,166,0.6)]'
+                    : 'bg-indigo-500'
                 }`}
               />
 
-              <div className="rounded-2xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 p-5 sm:p-6 hover:border-sky-500/40 transition-all duration-300 shadow-xs">
+              <div className="rounded-2xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 p-5 sm:p-6 hover:border-indigo-500/40 transition-all duration-300 shadow-xs">
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/25 text-teal-700 dark:text-teal-300 text-xs font-medium">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-violet-500/10 border border-violet-500/25 text-violet-700 dark:text-violet-300 text-xs font-medium">
                     <Calendar className="w-3.5 h-3.5" />
                     {exp.period}
                     {exp.current && (
-                      <span className="ml-1 w-2 h-2 rounded-full bg-teal-500 animate-pulse" />
+                      <span className="ml-1 w-2 h-2 rounded-full bg-violet-500 animate-pulse" />
                     )}
                   </span>
 
@@ -57,7 +57,7 @@ export function Experience() {
                 <h3 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">
                   {exp.role}
                 </h3>
-                <p className="text-sky-600 dark:text-sky-400 font-medium text-sm mt-0.5 mb-4 flex items-center gap-1.5">
+                <p className="text-indigo-600 dark:text-indigo-400 font-medium text-sm mt-0.5 mb-4 flex items-center gap-1.5">
                   <Briefcase className="w-4 h-4" />
                   {exp.company}
                 </p>
@@ -68,7 +68,7 @@ export function Experience() {
                       key={item}
                       className="flex items-start gap-2.5 text-slate-600 dark:text-slate-300 text-sm leading-relaxed"
                     >
-                      <span className="mt-2 w-1.5 h-1.5 rounded-full bg-teal-500 dark:bg-teal-400 shrink-0" />
+                      <span className="mt-2 w-1.5 h-1.5 rounded-full bg-violet-500 dark:bg-violet-400 shrink-0" />
                       <span>{item}</span>
                     </li>
                   ))}

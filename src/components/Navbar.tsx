@@ -70,7 +70,7 @@ export function Navbar({ theme, onToggleTheme, onOpenResume }: NavbarProps) {
                 href={item.href}
                 className={`px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 ${
                   isActive
-                    ? 'bg-white dark:bg-sky-500/15 text-sky-600 dark:text-sky-300 shadow-xs border border-slate-200 dark:border-sky-500/30'
+                    ? 'bg-white dark:bg-indigo-500/15 text-indigo-600 dark:text-indigo-300 shadow-xs border border-slate-200 dark:border-indigo-500/30'
                     : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:bg-slate-200/60 dark:hover:bg-slate-800/60'
                 }`}
               >
@@ -87,7 +87,7 @@ export function Navbar({ theme, onToggleTheme, onOpenResume }: NavbarProps) {
             onClick={onToggleTheme}
             aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
             title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
-            className="p-2 rounded-full bg-slate-100 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:text-sky-600 dark:hover:text-sky-300 transition-colors cursor-pointer"
+            className="p-2 rounded-full bg-slate-100 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-300 transition-colors cursor-pointer"
           >
             {theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
           </button>
@@ -95,14 +95,14 @@ export function Navbar({ theme, onToggleTheme, onOpenResume }: NavbarProps) {
           <button
             type="button"
             onClick={onOpenResume}
-            className="hidden sm:inline-flex px-3.5 py-2 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700/80 bg-white dark:bg-slate-900/80 text-slate-700 dark:text-slate-200 hover:border-sky-500/50 transition-all cursor-pointer"
+            className="hidden sm:inline-flex px-3.5 py-2 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700/80 bg-white dark:bg-slate-900/80 text-slate-700 dark:text-slate-200 hover:border-indigo-500/50 transition-all cursor-pointer"
           >
             Resume
           </button>
 
           <a
             href="#contact"
-            className="hidden sm:inline-flex px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-gradient-to-r from-sky-500 to-teal-400 text-slate-950 hover:brightness-110 transition-all shadow-sm shadow-sky-500/20"
+            className="hidden sm:inline-flex px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-gradient-to-r from-indigo-600 to-violet-600 text-white hover:brightness-110 transition-all shadow-sm shadow-indigo-500/20"
           >
             Hire Me
           </a>
@@ -129,7 +129,7 @@ export function Navbar({ theme, onToggleTheme, onOpenResume }: NavbarProps) {
                 <a
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
-                  className="block px-4 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-sky-600 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/70 transition-colors"
+                  className="block px-4 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/70 transition-colors"
                 >
                   {item.label}
                 </a>
@@ -149,7 +149,7 @@ export function Navbar({ theme, onToggleTheme, onOpenResume }: NavbarProps) {
               <a
                 href="#contact"
                 onClick={() => setMobileOpen(false)}
-                className="flex-1 py-2 text-center rounded-xl text-xs font-semibold bg-gradient-to-r from-sky-500 to-teal-400 text-slate-950"
+                className="flex-1 py-2 text-center rounded-xl text-xs font-semibold bg-gradient-to-r from-indigo-600 to-violet-600 text-white"
               >
                 Hire Me
               </a>

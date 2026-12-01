@@ -15,7 +15,7 @@ export function WhyWorkWithMe() {
       >
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-4 sm:mb-5">
           <div>
-            <span className="inline-block px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/25 text-sky-600 dark:text-sky-400 text-[11px] font-semibold uppercase tracking-widest mb-2">
+            <span className="inline-block px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/25 text-indigo-600 dark:text-indigo-400 text-[11px] font-semibold uppercase tracking-widest mb-2">
               Value Proposition
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
@@ -31,10 +31,10 @@ export function WhyWorkWithMe() {
           {whyWorkWithMe.map((item) => (
             <div
               key={item.id}
-              className="rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200/90 dark:border-slate-800 p-4 hover:border-teal-500/40 transition-colors"
+              className="rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200/90 dark:border-slate-800 p-4 hover:border-violet-500/40 transition-colors"
             >
               <div className="flex items-start gap-2.5">
-                <ShieldCheck className="w-4 h-4 text-teal-600 dark:text-teal-400 shrink-0 mt-0.5" />
+                <ShieldCheck className="w-4 h-4 text-violet-600 dark:text-violet-400 shrink-0 mt-0.5" />
                 <div>
                   <h3 className="text-sm font-bold text-slate-900 dark:text-white mb-1">
                     {item.title}

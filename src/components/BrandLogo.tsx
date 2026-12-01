@@ -14,12 +14,12 @@ export function BrandLogo({ className = '', showText = true }: BrandLogoProps) {
       >
         <defs>
           <linearGradient id="navStGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#0ea5e9" />
-            <stop offset="100%" stopColor="#14b8a6" />
+            <stop offset="0%" stopColor="#6366f1" />
+            <stop offset="100%" stopColor="#8b5cf6" />
           </linearGradient>
           <linearGradient id="navStStroke" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#38bdf8" />
-            <stop offset="100%" stopColor="#2dd4bf" />
+            <stop offset="0%" stopColor="#818cf8" />
+            <stop offset="100%" stopColor="#a78bfa" />
           </linearGradient>
         </defs>
         <rect
@@ -34,14 +34,14 @@ export function BrandLogo({ className = '', showText = true }: BrandLogoProps) {
         />
         <path
           d="M17 22L10 32L17 42"
-          stroke="#38bdf8"
+          stroke="#818cf8"
           strokeWidth="3.2"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
         <path
           d="M47 22L54 32L47 42"
-          stroke="#2dd4bf"
+          stroke="#a78bfa"
           strokeWidth="3.2"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -63,9 +63,9 @@ export function BrandLogo({ className = '', showText = true }: BrandLogoProps) {
       {showText && (
         <div className="flex flex-col leading-none">
           <span className="text-base font-bold tracking-tight text-slate-900 dark:text-white">
-            Sivasubramanian<span className="text-sky-500 dark:text-sky-400">.</span>
+            Sivasubramanian<span className="text-indigo-500 dark:text-indigo-400">.</span>
           </span>
-          <span className="text-[10px] font-mono uppercase tracking-widest text-teal-600 dark:text-teal-400/90 mt-0.5">
+          <span className="text-[10px] font-mono uppercase tracking-widest text-violet-600 dark:text-violet-400/90 mt-0.5">
             Freelance Dev
           </span>
         </div>

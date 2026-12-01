@@ -27,7 +27,7 @@ export function Services({ onSelectService }: ServicesProps) {
       >
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-3 mb-4 sm:mb-5">
           <div>
-            <span className="inline-block px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/25 text-teal-600 dark:text-teal-400 text-[11px] font-semibold uppercase tracking-widest mb-2">
+            <span className="inline-block px-3 py-1 rounded-full bg-violet-500/10 border border-violet-500/25 text-violet-600 dark:text-violet-400 text-[11px] font-semibold uppercase tracking-widest mb-2">
               Freelance Services
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
@@ -43,7 +43,7 @@ export function Services({ onSelectService }: ServicesProps) {
                 onClick={() => setActiveCategory(cat)}
                 className={`px-3.5 py-1.5 rounded-full text-xs font-medium transition-all cursor-pointer ${
                   activeCategory === cat
-                    ? 'bg-gradient-to-r from-sky-500 to-teal-400 text-slate-950 font-semibold shadow-sm'
+                    ? 'bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-semibold shadow-sm'
                     : 'bg-white dark:bg-slate-900/70 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-800 hover:text-slate-900 dark:hover:text-white'
                 }`}
               >
@@ -57,10 +57,10 @@ export function Services({ onSelectService }: ServicesProps) {
           {visibleServices.map((service) => (
             <div
               key={service.id}
-              className="group flex flex-col justify-between rounded-2xl bg-white dark:bg-slate-900/65 border border-slate-200 dark:border-slate-800/90 p-5 hover:border-teal-500/40 transition-all duration-300 shadow-xs"
+              className="group flex flex-col justify-between rounded-2xl bg-white dark:bg-slate-900/65 border border-slate-200 dark:border-slate-800/90 p-5 hover:border-violet-500/40 transition-all duration-300 shadow-xs"
             >
               <div>
-                <span className="inline-block text-[10px] font-mono uppercase tracking-wider text-teal-600 dark:text-teal-400 mb-2">
+                <span className="inline-block text-[10px] font-mono uppercase tracking-wider text-violet-600 dark:text-violet-400 mb-2">
                   {service.category}
                 </span>
                 <h3 className="text-base font-bold text-slate-900 dark:text-white mb-1.5">
@@ -74,7 +74,7 @@ export function Services({ onSelectService }: ServicesProps) {
               <a
                 href="#contact"
                 onClick={() => onSelectService(service.title)}
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-600 dark:text-sky-400 hover:text-teal-600 dark:hover:text-teal-300 transition-colors"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:text-violet-600 dark:hover:text-violet-300 transition-colors"
               >
                 Enquire Now
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />

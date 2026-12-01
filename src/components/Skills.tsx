@@ -22,7 +22,7 @@ export function Skills() {
       >
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-4 sm:mb-5">
           <div>
-            <span className="inline-block px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/25 text-sky-600 dark:text-sky-400 text-[11px] font-semibold uppercase tracking-widest mb-2">
+            <span className="inline-block px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/25 text-indigo-600 dark:text-indigo-400 text-[11px] font-semibold uppercase tracking-widest mb-2">
               Technical Stack
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
@@ -40,7 +40,7 @@ export function Skills() {
             return (
               <div
                 key={category.id}
-                className="group relative rounded-2xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 p-5 hover:border-sky-500/40 transition-all duration-300 overflow-hidden shadow-xs"
+                className="group relative rounded-2xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800/90 p-5 hover:border-indigo-500/40 transition-all duration-300 overflow-hidden shadow-xs"
               >
                 <div
                   className={`absolute inset-x-0 top-0 h-0.5 bg-gradient-to-r ${category.accent} opacity-80 group-hover:opacity-100 transition-opacity`}
@@ -50,7 +50,7 @@ export function Skills() {
                   <div
                     className={`w-9 h-9 rounded-xl bg-gradient-to-br ${category.accent} p-0.5 shadow-sm`}
                   >
-                    <div className="w-full h-full rounded-[10px] bg-white dark:bg-slate-950 flex items-center justify-center text-sky-600 dark:text-sky-300">
+                    <div className="w-full h-full rounded-[10px] bg-white dark:bg-slate-950 flex items-center justify-center text-indigo-600 dark:text-indigo-300">
                       <Icon className="w-4 h-4" />
                     </div>
                   </div>
@@ -63,7 +63,7 @@ export function Skills() {
                   {category.skills.map((skill) => (
                     <span
                       key={skill}
-                      className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-950/75 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 text-xs font-mono hover:border-sky-500/40 hover:text-sky-600 dark:hover:text-sky-300 transition-colors"
+                      className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-950/75 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 text-xs font-mono hover:border-indigo-500/40 hover:text-indigo-600 dark:hover:text-indigo-300 transition-colors"
                     >
                       {skill}
                     </span>

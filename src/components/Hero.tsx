@@ -13,8 +13,8 @@ export function Hero({ onOpenResume }: HeroProps) {
       className="relative pt-22 pb-8 sm:pt-26 sm:pb-10 px-3 sm:px-5 lg:px-6 overflow-hidden"
     >
       {/* Ambient glows */}
-      <div className="pointer-events-none absolute -top-28 -left-28 w-80 h-80 rounded-full bg-sky-500/10 dark:bg-sky-500/15 blur-3xl" />
-      <div className="pointer-events-none absolute top-1/3 -right-28 w-80 h-80 rounded-full bg-teal-500/10 blur-3xl" />
+      <div className="pointer-events-none absolute -top-28 -left-28 w-80 h-80 rounded-full bg-indigo-500/10 dark:bg-indigo-500/15 blur-3xl" />
+      <div className="pointer-events-none absolute top-1/3 -right-28 w-80 h-80 rounded-full bg-violet-500/10 blur-3xl" />
 
       <div className="max-w-[1440px] mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
         {/* Left Column */}
@@ -25,12 +25,12 @@ export function Hero({ onOpenResume }: HeroProps) {
           </div>
 
           <div className="space-y-3">
-            <p className="text-sm sm:text-base font-semibold text-sky-600 dark:text-sky-400 tracking-wide uppercase">
+            <p className="text-sm sm:text-base font-semibold text-indigo-600 dark:text-indigo-400 tracking-wide uppercase">
               {personalInfo.name}
             </p>
             <h1 className="text-3xl sm:text-5xl lg:text-[3.25rem] font-extrabold tracking-tight leading-[1.08] text-slate-900 dark:text-white">
               Building{' '}
-              <span className="bg-gradient-to-r from-sky-500 via-cyan-500 to-teal-500 dark:from-sky-400 dark:via-cyan-300 dark:to-teal-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-indigo-600 via-violet-500 to-purple-500 dark:from-indigo-400 dark:via-purple-300 dark:to-violet-400 bg-clip-text text-transparent">
                 Digital Solutions
               </span>{' '}
               That Make a Difference.
@@ -45,7 +45,7 @@ export function Hero({ onOpenResume }: HeroProps) {
           <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 sm:gap-3 pt-1">
             <a
               href="#projects"
-              className="group inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold bg-gradient-to-r from-sky-500 to-teal-400 text-slate-950 shadow-md shadow-sky-500/20 hover:brightness-110 hover:-translate-y-0.5 transition-all"
+              className="group inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-md shadow-indigo-500/20 hover:brightness-110 hover:-translate-y-0.5 transition-all"
             >
               View Projects
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -53,7 +53,7 @@ export function Hero({ onOpenResume }: HeroProps) {
 
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold bg-white dark:bg-slate-900/80 text-slate-800 dark:text-slate-200 border border-slate-300 dark:border-slate-700/80 hover:border-sky-500/60 transition-all"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold bg-white dark:bg-slate-900/80 text-slate-800 dark:text-slate-200 border border-slate-300 dark:border-slate-700/80 hover:border-indigo-500/60 transition-all"
             >
               Hire Me
             </a>
@@ -61,7 +61,7 @@ export function Hero({ onOpenResume }: HeroProps) {
             <button
               type="button"
               onClick={onOpenResume}
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-medium bg-slate-100 dark:bg-slate-900/50 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-teal-500/50 hover:text-teal-600 dark:hover:text-teal-300 transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-medium bg-slate-100 dark:bg-slate-900/50 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-violet-500/50 hover:text-violet-600 dark:hover:text-violet-300 transition-all cursor-pointer"
             >
               <FileDown className="w-4 h-4" />
               Download Resume
@@ -76,7 +76,7 @@ export function Hero({ onOpenResume }: HeroProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn Profile"
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs font-medium text-slate-700 dark:text-slate-300 hover:border-sky-500/50 hover:text-sky-600 dark:hover:text-sky-400 transition-colors"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs font-medium text-slate-700 dark:text-slate-300 hover:border-indigo-500/50 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
               >
                 <LinkedinIcon className="w-3.5 h-3.5" />
                 LinkedIn
@@ -86,7 +86,7 @@ export function Hero({ onOpenResume }: HeroProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="GitHub Profile"
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs font-medium text-slate-700 dark:text-slate-300 hover:border-sky-500/50 hover:text-sky-600 dark:hover:text-sky-400 transition-colors"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs font-medium text-slate-700 dark:text-slate-300 hover:border-indigo-500/50 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
               >
                 <GithubIcon className="w-3.5 h-3.5" />
                 GitHub
@@ -113,10 +113,10 @@ export function Hero({ onOpenResume }: HeroProps) {
           <div className="relative w-full max-w-md">
             {/* Profile Card */}
             <div className="relative rounded-2xl bg-white/95 dark:bg-slate-900/85 backdrop-blur-xl border border-slate-200 dark:border-slate-800 p-6 shadow-xl dark:shadow-2xl overflow-hidden">
-              <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-br from-sky-500/15 via-cyan-500/10 to-teal-500/15" />
+              <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-br from-indigo-500/15 via-violet-500/10 to-purple-500/15" />
 
               <div className="relative flex flex-col items-center text-center">
-                <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-br from-sky-400 to-teal-400 shadow-lg shadow-sky-500/20 mb-3.5">
+                <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-br from-indigo-400 to-violet-400 shadow-lg shadow-indigo-500/20 mb-3.5">
                   <div className="w-full h-full rounded-full overflow-hidden bg-slate-100 dark:bg-slate-950">
                     <img
                       src={personalInfo.avatar}
@@ -129,12 +129,12 @@ export function Hero({ onOpenResume }: HeroProps) {
                 <h2 className="text-xl font-bold text-slate-900 dark:text-white">
                   {personalInfo.name}
                 </h2>
-                <p className="text-teal-600 dark:text-teal-400 font-medium text-xs sm:text-sm mt-0.5 flex items-center gap-1.5">
+                <p className="text-violet-600 dark:text-violet-400 font-medium text-xs sm:text-sm mt-0.5 flex items-center gap-1.5">
                   <Terminal className="w-3.5 h-3.5 shrink-0" />
                   <span>Full Stack &amp; Freelance Developer</span>
                 </p>
                 <p className="text-slate-500 dark:text-slate-400 text-xs mt-1.5 flex items-center gap-1">
-                  <MapPin className="w-3.5 h-3.5 text-sky-500 shrink-0" />
+                  <MapPin className="w-3.5 h-3.5 text-indigo-500 shrink-0" />
                   <span>{personalInfo.shortLocation}</span>
                 </p>
 
@@ -154,7 +154,7 @@ export function Hero({ onOpenResume }: HeroProps) {
                 {/* Clean Non-Overlapping Tech Stack Row */}
                 <div className="w-full grid grid-cols-3 gap-2 mt-4 pt-4 border-t border-slate-200 dark:border-slate-800/90">
                   <div className="flex flex-col items-center p-2 rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200/80 dark:border-slate-800">
-                    <Code2 className="w-4 h-4 text-sky-600 dark:text-sky-400 mb-1" />
+                    <Code2 className="w-4 h-4 text-indigo-600 dark:text-indigo-400 mb-1" />
                     <span className="text-[11px] font-semibold text-slate-800 dark:text-slate-100 leading-tight">
                       React / Angular
                     </span>
@@ -163,7 +163,7 @@ export function Hero({ onOpenResume }: HeroProps) {
                     </span>
                   </div>
                   <div className="flex flex-col items-center p-2 rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200/80 dark:border-slate-800">
-                    <Layers className="w-4 h-4 text-teal-600 dark:text-teal-400 mb-1" />
+                    <Layers className="w-4 h-4 text-violet-600 dark:text-violet-400 mb-1" />
                     <span className="text-[11px] font-semibold text-slate-800 dark:text-slate-100 leading-tight">
                       ASP.NET Core
                     </span>
